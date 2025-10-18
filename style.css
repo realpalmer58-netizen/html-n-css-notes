@@ -1,0 +1,44 @@
+body{
+    font-size: 20px;
+    background-image: url(pg2.jpg);
+    background-attachment: fixed;
+background-position: 10px;
+background-size: cover;
+background-repeat: no-repeat;
+}
+header{
+    background-color: grey;
+      padding: 20px;
+    
+    
+    nav{
+        color: white;
+    text-align: center;
+    margin:0 15px;
+    font-size: 20px;
+}
+}
+
+h1{color: aqua;
+    text-align: center;
+
+}
+p{color: antiquewhite;
+
+}
+#p1{
+    color:yellow;
+}
+#p2{
+    color:rgb(32, 88, 241);
+}
+#p3{
+    color:rgb(26, 227, 23);
+}
+#p4{
+    color:rgb(245, 10, 225);
+}
+
+.odd{
+    color: aqua;
+}
